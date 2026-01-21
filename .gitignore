@@ -1,0 +1,27 @@
+# Models (too large for git)
+lfm2.5-abliterated*/
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+ENV/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# erichartford.md (not part of this project)
+erichartford.md

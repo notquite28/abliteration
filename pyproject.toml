@@ -1,0 +1,20 @@
+[project]
+name = "abliteration"
+version = "0.1.0"
+description = "Abliteration: Uncensoring LLMs by removing refusal directions"
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "transformers>=4.40.0",
+    "torch>=2.0.0",
+    "accelerate>=0.20.0",
+    "transformer_lens>=1.7.0",
+    "datasets>=2.14.0",
+    "einops>=0.7.0",
+    "tiktoken>=0.5.0",
+    "jaxtyping>=0.2.0",
+    "tqdm>=4.66.0",
+]
+
+[tool.hatch.build.targets.wheel]
+packages = []
